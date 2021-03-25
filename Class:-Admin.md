@@ -66,4 +66,4 @@ You shouldn’t alter the properties directly, but instead use the methods ([see
 ---
 
 ## Source
-File: [direwolf-plugin-template/plugin.php](https://github.com/DirewolfDesign/direwolf-plugin-template/blob/master/classes/core/class-admin.php)
+File: [direwolf-plugin-template/classes/core/admin.php](https://github.com/DirewolfDesign/direwolf-plugin-template/blob/master/classes/core/class-admin.php)

@@ -2,7 +2,7 @@
 
 ### GETTING STARTED
 
-*Coming Soon*
+* [Installing Your Plugin](https://github.com/DirewolfDesign/direwolf-plugin-template/wiki/Installing-Your-Plugin)
 
 ### Classes
 

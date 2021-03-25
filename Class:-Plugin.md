@@ -42,7 +42,9 @@ use {{plugin_namespace}}\Plugin as {{plugin_namespace}};
 ## Properties & Methods
 
 This is the formal documentation of `Plugin`. 
-You shouldn’t alter the properties directly, but instead use the methods ([see methods list below](#methods-list)) to interact with them.
+You shouldn’t alter the properties directly, but instead use the methods ([see methods list below](#methods)) to interact with them.
+
+---
 
 ### Properties
 
@@ -58,9 +60,13 @@ Returns the absolute URL to your plugin's directory
 * `$plugin_methods`<br />
 Contains a list of dynamic methods that can be called by your plugin. Useful for referencing sub-classes loaded into your plugin at runtime.
 
+---
+
 ### Parameters
 
 *none*
+
+---
 
 ### Methods
 
@@ -77,3 +83,8 @@ Contains a list of dynamic methods that can be called by your plugin. Useful for
 * [load_class](#method-link) - Helper method to load a plugin class into the plugin. - *See [Plugin Setup: Custom Classes](#docs-link)*
 * [_register_class_prop](#method-link) - Registers a sub-class as a property of the main plugin class so it can be accessed through a method call - *See [Plugin Setup: Accessing Classes](#docs-link)* - *private*
 * [_include_dependencies](#method-link) - Loads the required classes for the plugin to run - *See [Hook:load_dependencies](#hook-link)* - *private*
+
+---
+
+## Source
+File: [direwolf-plugin-template/plugin.php](https://github.com/DirewolfDesign/direwolf-plugin-template/blob/master/plugin.php)

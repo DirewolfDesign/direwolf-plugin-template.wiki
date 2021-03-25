@@ -1,9 +1,3 @@
-## WIKI NAVIGATION
-
-* [Home](https://github.com/DirewolfDesign/direwolf-plugin-template/wiki)
-* **Classes**
-  * [Test](https://github.com/DirewolfDesign/direwolf-plugin-template/wiki)
-* **Functions**
-  * [Test](https://github.com/DirewolfDesign/direwolf-plugin-template/wiki)
-* **Hooks**
-  * [Test](https://github.com/DirewolfDesign/direwolf-plugin-template/wiki)
+## CLASSES
+* [Class: Plugin](https://github.com/DirewolfDesign/direwolf-plugin-template/wiki/Class:-Plugin)
+* [Class: Admin](https://github.com/DirewolfDesign/direwolf-plugin-template/wiki/Class:-Admin)

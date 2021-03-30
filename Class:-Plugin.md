@@ -86,5 +86,21 @@ Contains a list of dynamic methods that can be called by your plugin. Useful for
 
 ---
 
+### Actions & Filters
+
+#### Actions
+
+* [activation_hook](#hook-link) - Fired when the plugin is activated in WordPress
+* [deactivation_hook](#hook-link) - Fired when the plugin is deactivated in WordPress
+* [init](#hook-link) - Fired when the plugin is initialised on each page load
+* [load_dependencies](#hook-link) - Fired directly after the plugin has loaded it's core classes
+
+#### Filters
+
+* [plugin_path](#hook-link) - Allows the absolute path to the plugin to be modified
+* [plugin_url](#hook-link) - Allows the absolute URL to the plugin to be modified
+
+---
+
 ## Source
 File: [direwolf-plugin-template/plugin.php](https://github.com/DirewolfDesign/direwolf-plugin-template/blob/master/plugin.php)

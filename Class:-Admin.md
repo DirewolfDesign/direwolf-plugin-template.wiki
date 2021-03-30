@@ -67,8 +67,7 @@ You shouldn’t alter the properties directly, but instead use the methods ([see
 
 ### Actions & Filters
 
-> **NOTE: All action and filter hook names are prefixed with the text-domain of your plugin.**
-> 
+> **NOTE: All action and filter hook names are prefixed with the text-domain of your plugin.**<br />
 > e.g: If your plugin's text domain is `my-plugin`, the `admin_menu` hook would become: `my-plugin/admin_menu`
 
 #### Actions
